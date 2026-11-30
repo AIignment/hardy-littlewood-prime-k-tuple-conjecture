@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Hardy-Littlewood Prime k-Tu
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/hardy-littlewood-prime-k-tuple-conjecture/#step-pm-018-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/hardy-littlewood-prime-k-tuple-conjecture/pm-018-formalize|Formalize Hardy-Littlewood Prime k-Tuple Conjecture in Lean 4]]
+
+### Unlocks
+
+- [[programs/hardy-littlewood-prime-k-tuple-conjecture/frt_64ec05a60941|Push the frontier: Hardy-Littlewood Prime k-Tuple Conjecture]]
 
 <!-- agihome:end -->
 

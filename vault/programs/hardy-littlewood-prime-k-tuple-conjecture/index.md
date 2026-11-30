@@ -27,6 +27,8 @@ For every finite admissible set H={h_1,...,h_k} of distinct integers, prove that
 
 - [[programs/hardy-littlewood-prime-k-tuple-conjecture/pm-018-formalize|Formalize Hardy-Littlewood Prime k-Tuple Conjecture in Lean 4]] `verified` · w20
 - [[programs/hardy-littlewood-prime-k-tuple-conjecture/pm-018-frontier|Map barriers, subcases & attack frontier for Hardy-Littlewood Prime k-Tuple Conjecture]] `verified` · w30
+- [[programs/hardy-littlewood-prime-k-tuple-conjecture/frt_64ec05a60941|Push the frontier: Hardy-Littlewood Prime k-Tuple Conjecture]] `verified` · w60
+- [[programs/hardy-littlewood-prime-k-tuple-conjecture/task_806fb9ee70ce8ae9|Give a certified tail bound for an admissible-tuple singular series]] `verified` · w10
 
 <!-- agihome:end -->
 
